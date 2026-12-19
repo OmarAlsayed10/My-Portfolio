@@ -3,7 +3,20 @@ import { site } from '../../../../content'
 import type { Language } from '../../../../content'
 import { clamp, isCalm, smooth, useScrollScene } from '../../../../shared/motion/motion'
 
-const phoneSpots = [[.03, .12], [.5, .16], [.46, .7], [.02, .76], [.4, .83], [.12, .22], [.04, .645], [.44, .65], [.04, .9], [.52, .91], [.3, .28]]
+const rowHeight = 64
+const headerHeight = 60
+const edgeGap = 14
+
+const rowsBetween = (top: number, bottom: number) => Array.from({ length: Math.max(0, Math.floor((bottom - top) / rowHeight)) }, (_, row) => top + row * rowHeight)
+
+const freeSpots = (width: number, height: number, waiting: HTMLElement, heading: HTMLElement) => {
+  if (width <= 800) {
+    const rows = [...rowsBetween(headerHeight, waiting.offsetTop), ...rowsBetween(heading.offsetTop + heading.offsetHeight + edgeGap, height)]
+    return rows.map((top, row) => ({ top, fromRight: row % 2 === 1 }))
+  }
+  if (height <= 640) return rowsBetween(headerHeight, height).flatMap((top) => [{ top, fromRight: false }, { top, fromRight: true }])
+  return null
+}
 const pushDistance = 230
 
 const prepareOpening = (section: HTMLElement) => {
@@ -11,6 +24,8 @@ const prepareOpening = (section: HTMLElement) => {
   const desk = section.querySelector<HTMLElement>('.desk')!
   const first = section.querySelector<HTMLElement>('.first')!
   const reply = section.querySelector<HTMLElement>('.reply')!
+  const waitingLine = section.querySelector<HTMLElement>('.waiting')!
+  const heading = section.querySelector<HTMLElement>('h1')!
   const count = section.querySelector<HTMLElement>('.waiting i')!
   const pointer = { x: -999, y: -999 }
   const started = performance.now()
@@ -20,8 +35,8 @@ const prepareOpening = (section: HTMLElement) => {
   return (progress: number, now: number) => {
     const width = desk.clientWidth
     const height = desk.clientHeight
-    const small = innerWidth <= 800
-    const visible = small ? phoneSpots.length : notes.length
+    const spots = freeSpots(width, height, waitingLine, heading)
+    const visible = Math.min(notes.length, spots?.length ?? notes.length)
     let waiting = 0
     notes.forEach((note) => {
       const { node, index } = note
@@ -33,9 +48,10 @@ const prepareOpening = (section: HTMLElement) => {
       const leave = smooth((progress - turn - .06) / .13)
       node.classList.toggle('done', done)
       if (born > 0 && !done) waiting++
-      const [x, y] = small ? phoneSpots[index] : [note.x, note.y]
-      const left = Math.min(x * width, width - node.offsetWidth - 14)
-      const top = Math.min(y * height, height - node.offsetHeight - 14)
+      const spot = spots?.[index]
+      const farLeft = width - node.offsetWidth - edgeGap
+      const left = spot ? (spot.fromRight ? farLeft : edgeGap) : Math.min(note.x * width, farLeft)
+      const top = spot ? spot.top : Math.min(note.y * height, height - node.offsetHeight - edgeGap)
       const awayX = left + node.offsetWidth / 2 - pointer.x
       const awayY = top + node.offsetHeight / 2 - pointer.y
       const distance = Math.hypot(awayX, awayY) || 1
