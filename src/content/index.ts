@@ -1,52 +1,43 @@
-import aboutJson from './about.json'
 import projectsJson from './projects.json'
-import questionsJson from './questions.json'
-import skillsJson from './skills.json'
+import siteJson from './site.json'
 
 export type Language = 'en' | 'ar'
-export type SceneName = 'intro' | 'work' | 'capabilities' | 'about' | 'studio' | 'contact'
-export type ProjectCategory = 'Online Stores' | 'Bots' | 'Study & Learning' | 'Healthcare' | 'AI Tools' | 'Websites' | 'Mobile Apps' | 'Desktop Apps' | 'Browser Extensions'
-export type ProjectStatus = 'done' | 'in-progress'
+export type Text = { en: string; ar: string }
+export type Message = { from: Text; question: Text; answer: Text }
+export type TitledCopy = { title: Text; copy: Text }
 
-type BilingualText = { en: string; ar: string }
+export type Showcase = Message & {
+  media: string
+  fact: Text
+  line: Text
+  detail: Text
+  embed?: boolean
+  app?: boolean
+}
 
 export type Project = {
   slug: string
   name: string
-  categories: ProjectCategory[]
-  status: ProjectStatus
-  discipline: BilingualText
-  description: BilingualText
-  scope: BilingualText
-  challenge: BilingualText
-  approach: BilingualText
-  outcome: BilingualText
-  business?: BilingualText
-  headline: BilingualText
+  description: Text
+  headline: Text
   story: { en: string[]; ar: string[] }
-  beforeAfter: { before: BilingualText; after: BilingualText }[]
-  work: { title: BilingualText; copy: BilingualText }[]
-  roles: { who: BilingualText; gets: BilingualText }[]
-  fit: BilingualText
-  trust: BilingualText[]
-  results?: { value: string; label: BilingualText }[]
-  publishedAt: string
-  images: string[]
-  technologies: string[]
+  beforeAfter: { before: Text; after: Text }[]
+  work: TitledCopy[]
+  roles: { who: Text; gets: Text }[]
+  fit: Text
+  business: Text
+  trust: Text[]
+  results?: { value: string; label: Text }[]
   links: { github: string | null; demo: string | null; download: string | null }
+  show?: Showcase
 }
 
-export type Question = { question: BilingualText; answer: BilingualText }
-export type Skill = { name: string; nameAr?: string; icon: string }
-export type SkillGroup = { title: string; titleAr: string; skills: Skill[] }
+export type Product = Project & { show: Showcase }
 
-export const aboutContent = aboutJson
-export const projects = projectsJson as Project[]
-export const questions = questionsJson as Question[]
-export const skillGroups = skillsJson as SkillGroup[]
-export const scenes = aboutJson.scenes as { name: SceneName; label: string; labelAr: string }[]
-export const sectionDetails = aboutJson.sections
-export const whatsappLink = aboutJson.brand.links.find((link) => link.label === 'WhatsApp')?.href ?? ''
-export const localized =(language: Language, english: string, arabic: string) => language === 'ar' ? arabic : english
+export const site = siteJson
+const projects = projectsJson as Project[]
 export const projectBySlug = (slug: string) => projects.find((project) => project.slug === slug)
-export const projectYear = (project: Project) => new Date(project.publishedAt).getUTCFullYear().toString()
+export const nameOf = (slug: string) => projectBySlug(slug)?.name ?? slug
+export const products = site.productOrder.map(projectBySlug) as Product[]
+export const parts = site.partOrder.map(projectBySlug) as Project[]
+export const everything: Project[] = [...products, ...parts]

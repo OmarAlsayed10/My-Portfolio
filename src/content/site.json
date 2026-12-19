@@ -1,0 +1,1332 @@
+{
+  "brand": {
+    "name": {
+      "en": "Omar Alsayed",
+      "ar": "عمر السيد"
+    },
+    "email": "k.omar.alsayed@gmail.com",
+    "whatsapp": "https://wa.me/201552731225",
+    "linkedin": "https://www.linkedin.com/in/omaralsayed10/",
+    "github": "https://github.com/OmarAlsayed10"
+  },
+  "productOrder": [
+    "avira-sports",
+    "ikseer-health",
+    "OverQualified",
+    "parallel-world",
+    "roxana-paints",
+    "ebdaa-website",
+    "poxy",
+    "noterel",
+    "centlark"
+  ],
+  "partOrder": [
+    "overqualified-telegram-bot",
+    "clinicos-license",
+    "ikseer-website",
+    "overqualified-job-radar",
+    "kestrel-harness",
+    "stickaya"
+  ],
+  "common": {
+    "navigation": {
+      "en": "Main",
+      "ar": "التنقل الرئيسي"
+    },
+    "services": {
+      "en": "Services",
+      "ar": "الخدمات"
+    },
+    "products": {
+      "en": "Products",
+      "ar": "المنتجات"
+    },
+    "about": {
+      "en": "About",
+      "ar": "عن عمر"
+    },
+    "message": {
+      "en": "Message me",
+      "ar": "راسلني"
+    },
+    "language": {
+      "en": "العربية",
+      "ar": "English"
+    },
+    "answered": {
+      "en": "Answered by software",
+      "ar": "ردّ البرنامج"
+    },
+    "openSite": {
+      "en": "Open the site",
+      "ar": "افتح الموقع"
+    },
+    "download": {
+      "en": "Download the app",
+      "ar": "نزّل التطبيق"
+    },
+    "useHere": {
+      "en": "Use it here",
+      "ar": "جرّبه هنا"
+    },
+    "read": {
+      "en": "Read how it works",
+      "ar": "اعرف كيف يعمل"
+    },
+    "see": {
+      "en": "See",
+      "ar": "شاهد"
+    },
+    "seeIn": {
+      "en": "See it in",
+      "ar": "شاهده في"
+    },
+    "end": {
+      "en": "Tell me what keeps going wrong.",
+      "ar": "أخبرني بما يتعطل كل مرة."
+    },
+    "field": {
+      "en": "What keeps going wrong in your business?",
+      "ar": "ما الذي يتكرر تعطله في عملك؟"
+    },
+    "placeholder": {
+      "en": "Customers keep calling to ask if…",
+      "ar": "العملاء يتصلون كل يوم ليسألوا…"
+    },
+    "send": {
+      "en": "Send it on WhatsApp",
+      "ar": "أرسلها على واتساب"
+    },
+    "greeting": {
+      "en": "Hi Omar, ",
+      "ar": "أهلًا عمر، "
+    },
+    "email": {
+      "en": "Or send it by email",
+      "ar": "أو أرسلها بالبريد"
+    }
+  },
+  "home": {
+    "title": {
+      "en": "Omar Alsayed, software for businesses",
+      "ar": "عمر السيد، برامج للشركات"
+    },
+    "waiting": {
+      "en": "waiting for you",
+      "ar": "في انتظارك"
+    },
+    "question": {
+      "en": "How many of these did you answer today?",
+      "ar": "كم رسالة من هذه رددت عليها اليوم؟"
+    },
+    "answer": {
+      "en": "Software can answer them.",
+      "ar": "يمكن للبرنامج أن يرد عليها."
+    },
+    "intro": {
+      "en": "I'm Omar Alsayed. I build stores, booking systems, training platforms, apps and bots, so customers and staff get what they need without waiting for you.",
+      "ar": "أنا عمر السيد. أبني المتاجر وأنظمة الحجز ومنصات التدريب والتطبيقات والبوتات، ليحصل عملاؤك وموظفوك على ما يحتاجون إليه دون انتظارك."
+    },
+    "start": {
+      "en": "Tell me what keeps you busy",
+      "ar": "أخبرني بما يشغل يومك"
+    },
+    "inbox": [
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميلة"
+        },
+        "question": {
+          "en": "Is this available in large?",
+          "ar": "ده موجود لارج؟"
+        },
+        "answer": {
+          "en": "Sizes show on the site",
+          "ar": "المقاسات على الموقع"
+        },
+        "x": 0.04,
+        "y": 0.2
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميل"
+        },
+        "question": {
+          "en": "بكام ده؟",
+          "ar": "بكام ده؟"
+        },
+        "answer": {
+          "en": "السعر على الموقع",
+          "ar": "السعر على الموقع"
+        },
+        "x": 0.72,
+        "y": 0.13
+      },
+      {
+        "from": {
+          "en": "Patient",
+          "ar": "مريض"
+        },
+        "question": {
+          "en": "Can I come on Tuesday?",
+          "ar": "ينفع أجي التلات؟"
+        },
+        "answer": {
+          "en": "Booked online",
+          "ar": "اتحجز أونلاين"
+        },
+        "x": 0.8,
+        "y": 0.36
+      },
+      {
+        "from": {
+          "en": "Staff",
+          "ar": "موظف"
+        },
+        "question": {
+          "en": "Where is the patient file?",
+          "ar": "ملف المريض فين؟"
+        },
+        "answer": {
+          "en": "Found in seconds",
+          "ar": "ظهر في ثواني"
+        },
+        "x": 0.05,
+        "y": 0.66
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميلة"
+        },
+        "question": {
+          "en": "Where is my order?",
+          "ar": "طلبي وصل فين؟"
+        },
+        "answer": {
+          "en": "Tracked by link",
+          "ar": "بتتابعه من لينك"
+        },
+        "x": 0.6,
+        "y": 0.8
+      },
+      {
+        "from": {
+          "en": "Accountant",
+          "ar": "المحاسب"
+        },
+        "question": {
+          "en": "These two totals don't match",
+          "ar": "الرقمين مش زي بعض"
+        },
+        "answer": {
+          "en": "One total, always",
+          "ar": "رقم واحد دايمًا"
+        },
+        "x": 0.3,
+        "y": 0.1
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميل"
+        },
+        "question": {
+          "en": "Hello?",
+          "ar": "ألو؟"
+        },
+        "answer": {
+          "en": "Answered",
+          "ar": "تم الرد"
+        },
+        "x": 0.17,
+        "y": 0.45
+      },
+      {
+        "from": {
+          "en": "Manager",
+          "ar": "المدير"
+        },
+        "question": {
+          "en": "Who finished the training?",
+          "ar": "مين خلص التدريب؟"
+        },
+        "answer": {
+          "en": "Listed by name",
+          "ar": "القايمة بالاسم"
+        },
+        "x": 0.76,
+        "y": 0.62
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميلة"
+        },
+        "question": {
+          "en": "Can you send the photos again?",
+          "ar": "ابعتوا الصور تاني؟"
+        },
+        "answer": {
+          "en": "All in the catalogue",
+          "ar": "كلها في الكتالوج"
+        },
+        "x": 0.26,
+        "y": 0.84
+      },
+      {
+        "from": {
+          "en": "Patient",
+          "ar": "مريضة"
+        },
+        "question": {
+          "en": "فاضي معاد بكرة؟",
+          "ar": "فاضي معاد بكرة؟"
+        },
+        "answer": {
+          "en": "اتحجز أونلاين",
+          "ar": "اتحجز أونلاين"
+        },
+        "x": 0.02,
+        "y": 0.86
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميل"
+        },
+        "question": {
+          "en": "Did you get my payment?",
+          "ar": "التحويل وصل؟"
+        },
+        "answer": {
+          "en": "Marked as paid",
+          "ar": "اتسجل مدفوع"
+        },
+        "x": 0.5,
+        "y": 0.2
+      },
+      {
+        "from": {
+          "en": "Staff",
+          "ar": "موظفة"
+        },
+        "question": {
+          "en": "I forgot to write it down",
+          "ar": "نسيت أسجلها"
+        },
+        "answer": {
+          "en": "Saved on its own",
+          "ar": "اتحفظت لوحدها"
+        },
+        "x": 0.84,
+        "y": 0.83
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميل"
+        },
+        "question": {
+          "en": "Do you deliver to Alexandria?",
+          "ar": "بتوصلوا إسكندرية؟"
+        },
+        "answer": {
+          "en": "Shown at checkout",
+          "ar": "باين عند الدفع"
+        },
+        "x": 0.14,
+        "y": 0.31
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميلة"
+        },
+        "question": {
+          "en": "Anyone there?",
+          "ar": "حد هنا؟"
+        },
+        "answer": {
+          "en": "Yes, day and night",
+          "ar": "أيوه، ليل ونهار"
+        },
+        "x": 0.66,
+        "y": 0.47
+      },
+      {
+        "from": {
+          "en": "Supplier",
+          "ar": "المورد"
+        },
+        "question": {
+          "en": "Do you need more stock?",
+          "ar": "محتاجين بضاعة؟"
+        },
+        "answer": {
+          "en": "Low stock alert sent",
+          "ar": "وصل تنبيه بالنواقص"
+        },
+        "x": 0.4,
+        "y": 0.73
+      },
+      {
+        "from": {
+          "en": "Customer",
+          "ar": "عميل"
+        },
+        "question": {
+          "en": "Still waiting",
+          "ar": "لسه مستني"
+        },
+        "answer": {
+          "en": "Done",
+          "ar": "تم"
+        },
+        "x": 0.38,
+        "y": 0.36
+      }
+    ],
+    "cost": {
+      "title": {
+        "en": "What does answering them cost you?",
+        "ar": "كم يكلفك الرد عليها؟"
+      },
+      "many": {
+        "en": "Messages and calls a day",
+        "ar": "الرسائل والمكالمات يوميًا"
+      },
+      "long": {
+        "en": "Minutes for each",
+        "ar": "دقائق لكل واحدة"
+      },
+      "note": {
+        "en": "Counted over 26 working days.",
+        "ar": "محسوبة على 26 يوم عمل."
+      },
+      "result": {
+        "en": "hours a month spent repeating yourself. Full working days lost:",
+        "ar": "ساعة في الشهر في تكرار الكلام نفسه. أيام العمل الكاملة الضائعة:"
+      }
+    },
+    "servicesTitle": {
+      "en": "Pick the part that eats your day.",
+      "ar": "اختر ما يستهلك يومك."
+    },
+    "services": [
+      {
+        "slug": "avira-sports",
+        "name": {
+          "en": "Selling",
+          "ar": "البيع"
+        },
+        "copy": {
+          "en": "An online store that takes orders and local payments all day. You manage stock, prices and offers yourself.",
+          "ar": "متجر إلكتروني يستقبل الطلبات والدفع المحلي طوال اليوم. وتدير المخزون والأسعار والعروض بنفسك."
+        },
+        "from": {
+          "en": "Customer",
+          "ar": "عميلة"
+        },
+        "question": {
+          "en": "Is this available in large?",
+          "ar": "ده موجود لارج؟"
+        },
+        "answer": {
+          "en": "Sizes show on the site",
+          "ar": "المقاسات على الموقع"
+        }
+      },
+      {
+        "slug": "ikseer-health",
+        "name": {
+          "en": "Bookings and records",
+          "ar": "الحجوزات والسجلات"
+        },
+        "copy": {
+          "en": "A system for appointments, files and invoices that keeps working when the internet drops.",
+          "ar": "نظام للمواعيد والملفات والفواتير يواصل العمل حين ينقطع الإنترنت."
+        },
+        "from": {
+          "en": "Patient",
+          "ar": "مريض"
+        },
+        "question": {
+          "en": "Can I come on Tuesday?",
+          "ar": "ينفع أجي التلات؟"
+        },
+        "answer": {
+          "en": "Booked, and added to the calendar",
+          "ar": "اتحجز، واتضاف للمواعيد"
+        }
+      },
+      {
+        "slug": "parallel-world",
+        "name": {
+          "en": "Training people",
+          "ar": "تدريب الناس"
+        },
+        "copy": {
+          "en": "Courses for your staff or your students, with a record of who finished what.",
+          "ar": "دورات لموظفيك أو طلابك، مع سجل بمن أنهى ماذا."
+        },
+        "from": {
+          "en": "Manager",
+          "ar": "المدير"
+        },
+        "question": {
+          "en": "Who finished the training?",
+          "ar": "مين خلص التدريب؟"
+        },
+        "answer": {
+          "en": "Listed by name",
+          "ar": "القايمة بالاسم"
+        }
+      },
+      {
+        "slug": "poxy",
+        "name": {
+          "en": "Running a community",
+          "ar": "إدارة المجتمعات"
+        },
+        "copy": {
+          "en": "Telegram and Discord bots that welcome people, send offers and answer routine questions.",
+          "ar": "بوتات تيليجرام وديسكورد ترحب بالناس وترسل العروض وترد على الأسئلة المتكررة."
+        },
+        "from": {
+          "en": "Member",
+          "ar": "عضو"
+        },
+        "question": {
+          "en": "How do I get in?",
+          "ar": "أدخل إزاي؟"
+        },
+        "answer": {
+          "en": "Verified by the bot",
+          "ar": "البوت أكد العضوية"
+        }
+      },
+      {
+        "slug": "OverQualified",
+        "name": {
+          "en": "Charging for a service",
+          "ar": "بيع خدمة مدفوعة"
+        },
+        "copy": {
+          "en": "Plans or credits, online payment, limits and refunds, so your costs stay under control.",
+          "ar": "باقات أو رصيد، ودفع إلكتروني، وحدود للاستخدام، واسترداد، لتبقى تكاليفك تحت السيطرة."
+        },
+        "from": {
+          "en": "Client",
+          "ar": "عميل"
+        },
+        "question": {
+          "en": "Did you get my payment?",
+          "ar": "التحويل وصل؟"
+        },
+        "answer": {
+          "en": "Paid, and the credits are added",
+          "ar": "اتدفع، والرصيد اتضاف"
+        }
+      },
+      {
+        "slug": "ebdaa-website",
+        "name": {
+          "en": "Winning new clients",
+          "ar": "كسب عملاء جدد"
+        },
+        "copy": {
+          "en": "A website that shows your proof and turns visitors into requests, in Arabic and English.",
+          "ar": "موقع يعرض أدلتك ويحوّل الزوار إلى طلبات، بالعربية والإنجليزية."
+        },
+        "from": {
+          "en": "Client",
+          "ar": "عميلة"
+        },
+        "question": {
+          "en": "Can you send your certificates?",
+          "ar": "ممكن تبعتوا الشهادات؟"
+        },
+        "answer": {
+          "en": "They are on the site",
+          "ar": "موجودة على الموقع"
+        }
+      }
+    ],
+    "tour": {
+      "en": "Three questions my products already answer",
+      "ar": "ثلاثة أسئلة ترد عليها منتجاتي بالفعل"
+    },
+    "shelf": {
+      "en": "Now use them yourself",
+      "ar": "والآن جرّبها بنفسك"
+    },
+    "work": {
+      "en": "How it goes, start to finish",
+      "ar": "كيف يسير العمل من البداية إلى النهاية"
+    },
+    "workNote": {
+      "en": "You see something working at each stage, while changes are still cheap.",
+      "ar": "ترى شيئًا يعمل في كل مرحلة، والتعديل ما زال رخيصًا."
+    },
+    "why": {
+      "title": {
+        "en": "Why trust me with it?",
+        "ar": "لماذا تثق بي؟"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "I pay for my own mistakes",
+            "ar": "أدفع ثمن أخطائي"
+          },
+          "copy": {
+            "en": "I own Ikseer Clinic, OverQualified and Stickaya. I know what it means to pay for a product and need it to earn.",
+            "ar": "أملك Ikseer Clinic وOverQualified وStickaya، وأعرف معنى أن تدفع في منتج وتحتاج إلى أن يربح."
+          }
+        },
+        {
+          "title": {
+            "en": "You talk to the person building it",
+            "ar": "تتحدث مع من يبني لك"
+          },
+          "copy": {
+            "en": "Design, payments, security and support come from me. Nobody sits in between to lose what you said.",
+            "ar": "التصميم والمدفوعات والأمان والدعم مني أنا. ولا يوجد وسيط يضيع معه ما قلته."
+          }
+        },
+        {
+          "title": {
+            "en": "I tell you what wasn't tested",
+            "ar": "أخبرك بما لم يُختبر"
+          },
+          "copy": {
+            "en": "You hear what I checked and what I didn't before launch, so you aren't surprised after it.",
+            "ar": "تعرف قبل الإطلاق ما فحصته وما لم أفحصه، فلا تفاجأ بعده."
+          }
+        },
+        {
+          "title": {
+            "en": "You can leave",
+            "ar": "يمكنك أن تكمل مع غيري"
+          },
+          "copy": {
+            "en": "Clear controls, tests and short notes mean another developer can take over if you ever need one.",
+            "ar": "أدوات واضحة واختبارات وملاحظات قصيرة، ليكمل أي مطور آخر إذا احتجت إلى ذلك."
+          }
+        }
+      ]
+    },
+    "pay": {
+      "title": {
+        "en": "What you pay for",
+        "ar": "ما تدفع مقابله"
+      },
+      "items": [
+        {
+          "en": "The smallest version that fixes your most expensive problem.",
+          "ar": "أصغر نسخة تحل أغلى مشكلة عندك."
+        },
+        {
+          "en": "Security, backups and testing, as part of the price.",
+          "ar": "الأمان والنسخ الاحتياطية والاختبار، ضمن السعر."
+        },
+        {
+          "en": "A panel you run yourself, in Arabic and English.",
+          "ar": "لوحة تديرها بنفسك، بالعربية والإنجليزية."
+        },
+        {
+          "en": "14 days of free maintenance.",
+          "ar": "14 يومًا من الصيانة المجانية."
+        },
+        {
+          "en": "The code, which is yours once we make a deal.",
+          "ar": "الكود، وهو ملكك بمجرد اتفاقنا."
+        }
+      ]
+    },
+    "refuse": {
+      "title": {
+        "en": "When I'll say no",
+        "ar": "متى سأقول لا"
+      },
+      "items": [
+        {
+          "en": "You get five messages a day. Answering them is cheaper.",
+          "ar": "تصلك خمس رسائل في اليوم. الرد عليها أرخص."
+        },
+        {
+          "en": "A ready-made tool already does it well enough.",
+          "ar": "توجد أداة جاهزة تؤدي الغرض."
+        },
+        {
+          "en": "The feature won't pay for itself.",
+          "ar": "الميزة لن تغطي تكلفتها."
+        },
+        {
+          "en": "Nobody on your team would use it.",
+          "ar": "لن يستخدمها أحد في فريقك."
+        }
+      ]
+    },
+    "ask": {
+      "title": {
+        "en": "Before you message me",
+        "ar": "قبل أن تراسلني"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "How much will it cost?",
+            "ar": "كم سيكلف؟"
+          },
+          "copy": {
+            "en": "It depends on the first release. Tell me the problem, and I'll answer with what is included, what isn't, and what it costs to run, before you commit.",
+            "ar": "يعتمد على النسخة الأولى. أخبرني بالمشكلة، وسأرد عليك بما يشمله العمل وما لا يشمله وتكلفة تشغيله، قبل أن تلتزم بشيء."
+          }
+        },
+        {
+          "title": {
+            "en": "What if I don't know what I need?",
+            "ar": "وإذا كنت لا أعرف ما أحتاج إليه؟"
+          },
+          "copy": {
+            "en": "Tell me what keeps going wrong. Working out what to build is the first stage.",
+            "ar": "أخبرني بما يتعطل كل مرة. وتحديد ما نبنيه هو المرحلة الأولى."
+          }
+        },
+        {
+          "title": {
+            "en": "Will it work in Arabic?",
+            "ar": "هل سيعمل بالعربية؟"
+          },
+          "copy": {
+            "en": "Yes. Arabic and English are both built in from the first release, so you don't pay to redo it later.",
+            "ar": "نعم. العربية والإنجليزية موجودتان من النسخة الأولى، فلا تدفع لإعادة العمل لاحقًا."
+          }
+        },
+        {
+          "title": {
+            "en": "How will my customers pay?",
+            "ar": "كيف سيدفع عملائي؟"
+          },
+          "copy": {
+            "en": "By card or InstaPay, or cash if you deliver. My own product, OverQualified, takes local payments and handles refunds.",
+            "ar": "بالبطاقة أو InstaPay، أو نقدًا عند التوصيل. ومنتجي OverQualified يستقبل الدفع المحلي ويدير الاسترداد."
+          }
+        },
+        {
+          "title": {
+            "en": "Can you fix a system I already have?",
+            "ar": "هل يمكنك إصلاح نظام عندي؟"
+          },
+          "copy": {
+            "en": "Often, yes. I look at what holds it back first, then tell you whether fixing or replacing it is worth the money.",
+            "ar": "غالبًا نعم. أفحص أولًا ما يعطله، ثم أخبرك هل يستحق الإصلاح أم الاستبدال."
+          }
+        },
+        {
+          "title": {
+            "en": "Is my data safe?",
+            "ar": "هل بياناتي آمنة؟"
+          },
+          "copy": {
+            "en": "Passwords, permissions and backups are planned from the start, and I check that a backup can be restored before launch.",
+            "ar": "نخطط لكلمات المرور والصلاحيات والنسخ الاحتياطية من البداية، وأتأكد من إمكانية استعادة النسخة قبل الإطلاق."
+          }
+        }
+      ]
+    },
+    "end": {
+      "en": "One message left. It's yours.",
+      "ar": "بقيت رسالة واحدة. رسالتك أنت."
+    }
+  },
+  "stages": [
+    {
+      "title": {
+        "en": "Show me a normal day",
+        "ar": "أرني يوم عمل عاديًا"
+      },
+      "copy": {
+        "en": "You and your staff walk me through the work as it is today. I note what gets repeated, what goes wrong and which sales get lost.",
+        "ar": "تشرح لي أنت وفريقك كيف يسير العمل اليوم. وأسجل ما يتكرر وما يتعطل وما يضيع من مبيعات."
+      },
+      "output": {
+        "en": "You get: the problem, what it costs you, and what fixed looks like.",
+        "ar": "تحصل على: المشكلة، وتكلفتها، وشكل الحل."
+      }
+    },
+    {
+      "title": {
+        "en": "Agree the first release",
+        "ar": "نتفق على النسخة الأولى"
+      },
+      "copy": {
+        "en": "We cut everything that isn't needed. The first release does one useful job from start to finish.",
+        "ar": "نحذف كل ما لا يلزم. وتؤدي النسخة الأولى مهمة مفيدة واحدة من بدايتها إلى نهايتها."
+      },
+      "output": {
+        "en": "You get: what is included, what isn't, and how we'll check it.",
+        "ar": "تحصل على: ما يشمله العمل، وما لا يشمله، وكيف نتأكد منه."
+      }
+    },
+    {
+      "title": {
+        "en": "Choose how to build it",
+        "ar": "نختار طريقة البناء"
+      },
+      "copy": {
+        "en": "I pick what fits your budget and risk, and avoid anything you would pay for but not use.",
+        "ar": "أختار ما يناسب ميزانيتك ومخاطرك، وأتجنب ما ستدفع ثمنه ولن تستخدمه."
+      },
+      "output": {
+        "en": "You get: a plan, a timeline, and what it costs to run.",
+        "ar": "تحصل على: خطة، ومدة، وتكلفة التشغيل."
+      }
+    },
+    {
+      "title": {
+        "en": "Build where you can see it",
+        "ar": "نبني أمام عينيك"
+      },
+      "copy": {
+        "en": "Each stage gives you something to try, so you can correct me early.",
+        "ar": "تعطيك كل مرحلة شيئًا تجربه، فتصحح لي مبكرًا."
+      },
+      "output": {
+        "en": "You get: working parts, not progress reports.",
+        "ar": "تحصل على: أجزاء تعمل، لا تقارير."
+      }
+    },
+    {
+      "title": {
+        "en": "Test it, then launch",
+        "ar": "نختبر ثم نطلق"
+      },
+      "copy": {
+        "en": "I test the main steps on real phones, in Arabic and English, and check that your data can be restored.",
+        "ar": "أختبر أهم الخطوات على هواتف حقيقية بالعربية والإنجليزية، وأتأكد من إمكانية استعادة بياناتك."
+      },
+      "output": {
+        "en": "You get: a tested product, the handover, and 14 days of free maintenance.",
+        "ar": "تحصل على: منتج مختبر، وتسليم كامل، و14 يومًا من الصيانة المجانية."
+      }
+    }
+  ],
+  "services": {
+    "title": {
+      "en": "What would you rather stop doing?",
+      "ar": "ما الذي تود أن تتوقف عن فعله؟"
+    },
+    "intro": {
+      "en": "Each of these either brings money in or stops work that wastes it. Every one comes from something I have already built, and you can open it.",
+      "ar": "كل خدمة هنا إما تجلب المال أو توقف عملًا يهدره. وكلها من أشياء بنيتها بالفعل، ويمكنك فتحها."
+    },
+    "items": [
+      {
+        "slug": "avira-sports",
+        "name": {
+          "en": "An online store",
+          "ar": "متجر إلكتروني"
+        },
+        "copy": {
+          "en": "Your customers order and pay at any hour, and you run the store yourself.",
+          "ar": "يطلب عملاؤك ويدفعون في أي ساعة، وتدير المتجر بنفسك."
+        },
+        "gets": [
+          {
+            "en": "Stock counted by size and colour",
+            "ar": "مخزون محسوب لكل مقاس ولون"
+          },
+          {
+            "en": "Coupons and offers you write yourself",
+            "ar": "كوبونات وعروض تكتبها بنفسك"
+          },
+          {
+            "en": "Cash on delivery, with a price for each governorate",
+            "ar": "دفع عند الاستلام، وسعر توصيل لكل محافظة"
+          },
+          {
+            "en": "Order tracking, so fewer people ask",
+            "ar": "متابعة للطلب، فتقل الأسئلة"
+          }
+        ],
+        "from": {
+          "en": "Customer",
+          "ar": "عميلة"
+        },
+        "question": {
+          "en": "Where is my order?",
+          "ar": "طلبي وصل فين؟"
+        },
+        "answer": {
+          "en": "Track it here.",
+          "ar": "تابعيه من هنا."
+        }
+      },
+      {
+        "slug": "ikseer-health",
+        "name": {
+          "en": "A booking and records system",
+          "ar": "نظام حجوزات وسجلات"
+        },
+        "copy": {
+          "en": "Appointments, files and invoices in one place, even when the internet drops.",
+          "ar": "المواعيد والملفات والفواتير في مكان واحد، حتى حين ينقطع الإنترنت."
+        },
+        "gets": [
+          {
+            "en": "Works offline, with encrypted backups",
+            "ar": "يعمل دون إنترنت، مع نسخ احتياطية مشفرة"
+          },
+          {
+            "en": "Each person sees only what their job needs",
+            "ar": "يرى كل موظف ما يخص عمله فقط"
+          },
+          {
+            "en": "Templates for how your staff already write",
+            "ar": "قوالب تناسب طريقة كتابة فريقك"
+          },
+          {
+            "en": "Reports you can read without asking anyone",
+            "ar": "تقارير تقرؤها دون أن تسأل أحدًا"
+          }
+        ],
+        "from": {
+          "en": "Reception",
+          "ar": "الاستقبال"
+        },
+        "question": {
+          "en": "The internet is down. Can we still book?",
+          "ar": "النت قاطع. نعرف نحجز؟"
+        },
+        "answer": {
+          "en": "Yes. Nothing stops.",
+          "ar": "أيوه. مفيش حاجة بتقف."
+        }
+      },
+      {
+        "slug": "parallel-world",
+        "name": {
+          "en": "A training platform",
+          "ar": "منصة تدريب"
+        },
+        "copy": {
+          "en": "Sell courses, or train your own staff, and see who finished.",
+          "ar": "بع الدورات أو درّب فريقك، واعرف من أنهى."
+        },
+        "gets": [
+          {
+            "en": "Career paths, short lessons and challenges",
+            "ar": "مسارات مهنية ودروس قصيرة وتحديات"
+          },
+          {
+            "en": "Rewards that bring people back",
+            "ar": "جوائز تعيد الناس إلى التعلم"
+          },
+          {
+            "en": "A studio for whoever writes the courses",
+            "ar": "استوديو لمن يكتب الدورات"
+          },
+          {
+            "en": "Certificates and progress for each person",
+            "ar": "شهادات وتقدم لكل شخص"
+          }
+        ],
+        "from": {
+          "en": "Manager",
+          "ar": "المدير"
+        },
+        "question": {
+          "en": "Who finished the training?",
+          "ar": "مين خلص التدريب؟"
+        },
+        "answer": {
+          "en": "Here is the list, by name.",
+          "ar": "القايمة بالاسم أهي."
+        }
+      },
+      {
+        "slug": "poxy",
+        "name": {
+          "en": "Bots for Telegram and Discord",
+          "ar": "بوتات تيليجرام وديسكورد"
+        },
+        "copy": {
+          "en": "Routine messages get answered where your customers already are.",
+          "ar": "يُرد على الرسائل المتكررة في المكان الذي يوجد فيه عملاؤك."
+        },
+        "gets": [
+          {
+            "en": "New members welcomed and checked",
+            "ar": "ترحيب بالأعضاء الجدد والتحقق منهم"
+          },
+          {
+            "en": "Spam and raids stopped",
+            "ar": "إيقاف الرسائل المزعجة والهجمات"
+          },
+          {
+            "en": "Offers and posts on a schedule",
+            "ar": "عروض ومنشورات في مواعيدها"
+          },
+          {
+            "en": "Alerts sent to the people who asked for them",
+            "ar": "تنبيهات لمن طلبها"
+          }
+        ],
+        "from": {
+          "en": "New member",
+          "ar": "عضو جديد"
+        },
+        "question": {
+          "en": "How do I get in?",
+          "ar": "أدخل إزاي؟"
+        },
+        "answer": {
+          "en": "Press the button. You're verified.",
+          "ar": "اضغط الزرار وعضويتك هتتأكد."
+        }
+      },
+      {
+        "slug": "OverQualified",
+        "name": {
+          "en": "A paid online product",
+          "ar": "منتج مدفوع على الإنترنت"
+        },
+        "copy": {
+          "en": "Turn what you know into something people pay for online.",
+          "ar": "حوّل ما تعرفه إلى شيء يدفع الناس مقابله."
+        },
+        "gets": [
+          {
+            "en": "Plans or credits, with limits that protect your costs",
+            "ar": "باقات أو رصيد، مع حدود تحمي تكاليفك"
+          },
+          {
+            "en": "Card and InstaPay",
+            "ar": "بالبطاقة وInstaPay"
+          },
+          {
+            "en": "Refunds from your own panel",
+            "ar": "استرداد من لوحتك"
+          },
+          {
+            "en": "A free start that leads to paying",
+            "ar": "بداية مجانية تقود إلى الدفع"
+          }
+        ],
+        "from": {
+          "en": "Client",
+          "ar": "عميل"
+        },
+        "question": {
+          "en": "Did you get my payment?",
+          "ar": "التحويل وصل؟"
+        },
+        "answer": {
+          "en": "Yes. Your credits are ready.",
+          "ar": "أيوه. رصيدك جاهز."
+        }
+      },
+      {
+        "slug": "ebdaa-website",
+        "name": {
+          "en": "A website that wins clients",
+          "ar": "موقع يكسب العملاء"
+        },
+        "copy": {
+          "en": "The proof a buyer looks for, ready before they call.",
+          "ar": "الأدلة التي يبحث عنها المشتري، جاهزة قبل أن يتصل."
+        },
+        "gets": [
+          {
+            "en": "Services, past work and certificates",
+            "ar": "الخدمات والأعمال السابقة والشهادات"
+          },
+          {
+            "en": "Arabic and English",
+            "ar": "العربية والإنجليزية"
+          },
+          {
+            "en": "Requests sent straight to your team",
+            "ar": "طلبات تصل مباشرة إلى فريقك"
+          },
+          {
+            "en": "A profile they can download and forward",
+            "ar": "ملف يمكن تنزيله وإرساله"
+          }
+        ],
+        "from": {
+          "en": "Factory manager",
+          "ar": "مدير مصنع"
+        },
+        "question": {
+          "en": "Who have you worked with before?",
+          "ar": "اشتغلتوا مع مين قبل كده؟"
+        },
+        "answer": {
+          "en": "The whole list is on the site.",
+          "ar": "القايمة كلها على الموقع."
+        }
+      },
+      {
+        "slug": "noterel",
+        "name": {
+          "en": "A phone app",
+          "ar": "تطبيق هاتف"
+        },
+        "copy": {
+          "en": "An app for your customers or staff, in Arabic and English.",
+          "ar": "تطبيق لعملائك أو موظفيك، بالعربية والإنجليزية."
+        },
+        "gets": [
+          {
+            "en": "Works without internet",
+            "ar": "يعمل دون إنترنت"
+          },
+          {
+            "en": "Private data stays on the phone",
+            "ar": "تبقى البيانات الخاصة على الهاتف"
+          },
+          {
+            "en": "Voice, photos and receipts turned into text",
+            "ar": "تحويل الصوت والصور والإيصالات إلى نص"
+          },
+          {
+            "en": "Reminders at the right time",
+            "ar": "تذكيرات في وقتها"
+          }
+        ],
+        "from": {
+          "en": "Student",
+          "ar": "طالبة"
+        },
+        "question": {
+          "en": "Can you type up this lecture for me?",
+          "ar": "ممكن تكتبلي المحاضرة دي؟"
+        },
+        "answer": {
+          "en": "Turned into text, on the phone.",
+          "ar": "بقت نص، على التليفون نفسه."
+        }
+      }
+    ],
+    "included": {
+      "title": {
+        "en": "Always included",
+        "ar": "موجود دائمًا"
+      },
+      "items": [
+        {
+          "en": "A panel you run yourself, in Arabic and English.",
+          "ar": "لوحة تديرها بنفسك، بالعربية والإنجليزية."
+        },
+        {
+          "en": "Security, backups and testing on real phones.",
+          "ar": "أمان ونسخ احتياطية واختبار على هواتف حقيقية."
+        },
+        {
+          "en": "14 days of free maintenance after launch.",
+          "ar": "14 يومًا من الصيانة المجانية بعد الإطلاق."
+        }
+      ]
+    },
+    "unsure": {
+      "title": {
+        "en": "Not sure which one?",
+        "ar": "لا تعرف أيها تختار؟"
+      },
+      "copy": {
+        "en": "Describe what keeps going wrong. Working out what to build is my job, and the first stage.",
+        "ar": "صف ما يتعطل كل مرة. وتحديد ما نبنيه عملي أنا، وهو المرحلة الأولى."
+      }
+    }
+  },
+  "products": {
+    "title": {
+      "en": "Open them. Judge for yourself.",
+      "ar": "افتحها واحكم بنفسك."
+    },
+    "intro": {
+      "en": "Some are mine and some belong to clients. Seven are websites you can visit now, one is an app you can download, and one is in testing.",
+      "ar": "بعضها ملكي وبعضها لعملاء. سبعة منها مواقع يمكنك زيارتها الآن، وواحد تطبيق يمكنك تنزيله، وواحد قيد التجربة."
+    },
+    "parts": {
+      "en": "Built around them",
+      "ar": "بُنيت حولها"
+    }
+  },
+  "product": {
+    "changed": {
+      "en": "What changed",
+      "ar": "ما الذي تغيّر"
+    },
+    "decided": {
+      "en": "What we decided, and why",
+      "ar": "ما قررناه، ولماذا"
+    },
+    "who": {
+      "en": "Who gets what",
+      "ar": "من يحصل على ماذا"
+    },
+    "believe": {
+      "en": "Why you can believe it",
+      "ar": "لماذا يمكنك تصديق ذلك"
+    },
+    "business": {
+      "en": "What it does for the business",
+      "ar": "فائدته للعمل"
+    },
+    "fit": {
+      "en": "This is for you if",
+      "ar": "يناسبك إذا كان هذا حالك"
+    },
+    "next": {
+      "en": "Next product",
+      "ar": "المنتج التالي"
+    }
+  },
+  "about": {
+    "title": {
+      "en": "I pay for my own mistakes too.",
+      "ar": "أنا أيضًا أدفع ثمن أخطائي."
+    },
+    "intro": {
+      "en": "I'm Omar Alsayed. I build software for business owners, and I run products of my own: Ikseer Clinic, OverQualified and Stickaya. I know what it means to pay for a product and need it to earn.",
+      "ar": "أنا عمر السيد. أبني البرامج لأصحاب الأعمال، وأدير منتجات خاصة بي: Ikseer Clinic وOverQualified وStickaya. وأعرف معنى أن تدفع في منتج وتحتاج إلى أن يربح."
+    },
+    "change": {
+      "title": {
+        "en": "What that changes for you",
+        "ar": "ماذا يعني ذلك لك"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "I watch the cost",
+            "ar": "أنتبه إلى التكلفة"
+          },
+          "copy": {
+            "en": "I weigh what customers will pay against what it costs to build, run and support. That is how I find the smallest release that solves the problem.",
+            "ar": "أوازن بين ما سيدفعه العملاء وتكلفة البناء والتشغيل والدعم. وبهذا أصل إلى أصغر نسخة تحل المشكلة."
+          }
+        },
+        {
+          "title": {
+            "en": "One person is responsible",
+            "ar": "شخص واحد مسؤول"
+          },
+          "copy": {
+            "en": "You work with me from the first idea to launch: design, payments, security and support. There is nobody else to chase.",
+            "ar": "تعمل معي من الفكرة الأولى إلى الإطلاق: التصميم والمدفوعات والأمان والدعم. ولا أحد غيري تلاحقه."
+          }
+        },
+        {
+          "title": {
+            "en": "You can check my work",
+            "ar": "يمكنك فحص عملي"
+          },
+          "copy": {
+            "en": "Clinic software, a paid career service, a store with over 1,000 orders, a training platform and bots. Open them before you talk to me.",
+            "ar": "برنامج عيادات، وخدمة مدفوعة للباحثين عن عمل، ومتجر تجاوز 1,000 طلب، ومنصة تدريب، وبوتات. افتحها قبل أن تتحدث معي."
+          }
+        }
+      ]
+    },
+    "standards": {
+      "title": {
+        "en": "What stays true on every project",
+        "ar": "ما يبقى ثابتًا في كل مشروع"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Your data stays safe",
+            "ar": "بياناتك في أمان"
+          },
+          "copy": {
+            "en": "Passwords, permissions, and backups are planned from the start, before a problem can cost you customers.",
+            "ar": "تُخطَّط كلمات المرور والصلاحيات والنسخ الاحتياطية من البداية، قبل أن تكلفك أي مشكلة عملاءك."
+          }
+        },
+        {
+          "title": {
+            "en": "Arabic and English from day one",
+            "ar": "العربية والإنجليزية من اليوم الأول"
+          },
+          "copy": {
+            "en": "Both languages are built in from the start, so you never pay to redo it later.",
+            "ar": "تُبنى اللغتان معًا من البداية، فلا تدفع لإعادة العمل لاحقًا."
+          }
+        },
+        {
+          "title": {
+            "en": "Honest reporting",
+            "ar": "صراحة في التقارير"
+          },
+          "copy": {
+            "en": "I tell you what was really tested and what was not, so you are never surprised after launch.",
+            "ar": "أخبرك بما جُرِّب فعلًا وما لم يُجرَّب، فلا تفاجأ بشيء بعد الإطلاق."
+          }
+        },
+        {
+          "title": {
+            "en": "You are not locked in",
+            "ar": "لست مرتبطًا بي"
+          },
+          "copy": {
+            "en": "Clear controls, tests, and short notes mean another developer can take over if you ever need one.",
+            "ar": "أدوات تحكم واضحة واختبارات وملاحظات مختصرة، ليتمكن أي مطور آخر من المتابعة إذا احتجت إلى ذلك."
+          }
+        }
+      ]
+    },
+    "tool": {
+      "title": {
+        "en": "One person can't do all this. Right?",
+        "ar": "شخص واحد لا يستطيع كل هذا. صحيح؟"
+      },
+      "copy": {
+        "en": "I built a tool that runs AI coding assistants under strict limits. They do the slow parts, nothing changes without approval, and every run is recorded.",
+        "ar": "بنيت أداة تشغّل مساعدي البرمجة بالذكاء الاصطناعي بحدود صارمة. ينفذون الأجزاء البطيئة، ولا يتغير شيء دون موافقة، ويُسجل كل تشغيل."
+      },
+      "see": {
+        "en": "See how that works",
+        "ar": "شاهد كيف يعمل ذلك"
+      },
+      "link": {
+        "en": "Read about Kestrel Harness",
+        "ar": "اقرأ عن Kestrel Harness"
+      }
+    }
+  },
+  "contact": {
+    "title": {
+      "en": "Send me an email.",
+      "ar": "أرسل لي بريدًا."
+    },
+    "name": {
+      "en": "Name",
+      "ar": "الاسم"
+    },
+    "email": {
+      "en": "Email",
+      "ar": "البريد الإلكتروني"
+    },
+    "company": {
+      "en": "Company (optional)",
+      "ar": "الشركة (اختياري)"
+    },
+    "message": {
+      "en": "What keeps going wrong?",
+      "ar": "ما الذي يتعطل كل مرة؟"
+    },
+    "send": {
+      "en": "Send",
+      "ar": "أرسل"
+    }
+  }
+}

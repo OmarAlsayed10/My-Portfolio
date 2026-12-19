@@ -1,1 +1,0 @@
-export { MethodFace } from './MethodFace'

@@ -1,1 +1,0 @@
-export { CubeFace } from './CubeFace'

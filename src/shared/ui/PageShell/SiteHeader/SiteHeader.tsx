@@ -1,19 +1,35 @@
-import { Link } from 'react-router'
-import { aboutContent, localized } from '../../../../content'
+import { useEffect, useRef } from 'react'
+import { Link, NavLink } from 'react-router'
+import { site } from '../../../../content'
 import type { SiteControls } from '../../../types/site'
-import { HeaderControls } from '../../HeaderControls'
-import { MobileMenu } from '../../MobileMenu/MobileMenu'
-import { SiteHeaderTokens } from './SiteHeader.tokens'
 
-export const SiteHeader = ({ theme, toggleTheme, language, toggleLanguage }: SiteControls) => {
-  const navigationLinks = [{ to: '/projects', label: localized(language, 'Projects', 'المشاريع') }, { to: '/skills', label: localized(language, 'Services', 'الخدمات') }, { to: '/about', label: localized(language, 'About', 'عن عمر') }, { to: '/contact', label: localized(language, 'Contact', 'تواصل') }]
-  const navigationLabel = localized(language, 'Primary navigation', 'التنقل الرئيسي')
-  const controls = <HeaderControls className="mobile-menu-controls" theme={theme} toggleTheme={toggleTheme} language={language} toggleLanguage={toggleLanguage} />
+export const SiteHeader = ({ language, toggleLanguage }: SiteControls) => {
+  const bar = useRef<HTMLElement>(null)
 
-  return <header {...SiteHeaderTokens.root}>
-    <Link {...SiteHeaderTokens.wordmark} to="/" viewTransition>{localized(language, aboutContent.brand.name, aboutContent.brand.nameAr)}</Link>
-    <nav {...SiteHeaderTokens.navigation} aria-label={navigationLabel}>{navigationLinks.map((link) => <Link key={link.to} to={link.to} viewTransition>{link.label}</Link>)}</nav>
-    <div {...SiteHeaderTokens.controls}>{controls}</div>
-    <MobileMenu links={navigationLinks} controls={controls} label={navigationLabel} />
-  </header>
+  useEffect(() => {
+    let last = scrollY
+    const follow = () => {
+      const node = bar.current
+      if (!node) return
+      const opening = document.querySelector<HTMLElement>('.open')
+      const past = scrollY > (opening ? opening.offsetHeight - innerHeight : 20)
+      node.classList.toggle('away', past && scrollY > last && !node.contains(document.activeElement))
+      node.classList.toggle('solid', past)
+      last = scrollY
+    }
+    follow()
+    addEventListener('scroll', follow, { passive: true })
+    return () => removeEventListener('scroll', follow)
+  }, [])
+
+  return (
+    <header className="bar" ref={bar}>
+      <b><Link to="/">{site.brand.name[language]}</Link></b>
+      <NavLink to="/services">{site.common.services[language]}</NavLink>
+      <NavLink to="/projects">{site.common.products[language]}</NavLink>
+      <NavLink to="/about">{site.common.about[language]}</NavLink>
+      <a href="#contact">{site.common.message[language]}</a>
+      <button type="button" lang={language === 'en' ? 'ar' : 'en'} onClick={toggleLanguage}>{site.common.language[language]}</button>
+    </header>
+  )
 }

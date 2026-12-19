@@ -1,1 +1,0 @@
-export { IntroFace } from './IntroFace'

@@ -12,16 +12,16 @@
       "ar": "منصة مدفوعة للبحث عن عمل"
     },
     "description": {
-      "en": "A live subscription product that helps job seekers build a CV, match it to vacancies, and track applications, and charges them for it online.",
-      "ar": "منتج يعمل بالاشتراك ويساعد الباحث عن عمل على كتابة سيرته الذاتية ومطابقتها مع الوظائف ومتابعة طلبات التقديم، مع الدفع عبر الموقع."
+      "en": "A live paid product that helps job seekers build a CV, match it to vacancies and track applications. They pay online, only for what they use.",
+      "ar": "منتج مدفوع يساعد الباحث عن عمل على كتابة سيرته الذاتية ومطابقتها مع الوظائف ومتابعة طلبات التقديم. ويدفع عبر الموقع مقابل ما يستخدمه فقط."
     },
     "challenge": {
       "en": "Job seekers paid in time: one tool for the CV, another for AI help, job boards for vacancies, and a spreadsheet to keep track. No single product was earning from that whole journey.",
       "ar": "كان الباحث عن عمل يتنقل بين أداة للسيرة الذاتية وأخرى للذكاء الاصطناعي ومواقع للوظائف وجدول للمتابعة. ولم يكن هناك منتج واحد يجمع كل ذلك ويتقاضى مقابله."
     },
     "outcome": {
-      "en": "One account covers the full job hunt. Free users try the product, and more AI use moves them to a paid plan. The owner runs plans, payments, and refunds from an admin panel.",
-      "ar": "حساب واحد يكفي لكل خطوات البحث عن عمل. يبدأ المستخدم مجانًا، وحين يحتاج إلى استخدام أكبر ينتقل إلى باقة مدفوعة. وتُدار الباقات والمدفوعات والمبالغ المستردة من لوحة تحكم واحدة."
+      "en": "One account covers the full job hunt. Free users try the product, and more AI use moves them to paid credits. The owner runs credits, payments and refunds from an admin panel.",
+      "ar": "حساب واحد يكفي لكل خطوات البحث عن عمل. يبدأ المستخدم مجانًا، وحين يحتاج إلى استخدام أكبر يشتري رصيدًا. وتُدار الأرصدة والمدفوعات والمبالغ المستردة من لوحة تحكم واحدة."
     },
     "publishedAt": "2026-07-27T10:00:00.000Z",
     "images": [
@@ -61,8 +61,8 @@
       "ar": "تُحفظ السير الذاتية والخبرات والوظائف والتحليلات وطلبات التقديم كبيانات مترابطة في PostgreSQL عبر Prisma. والواجهة مبنية بـReact، والخادم بـExpress، مع Cloudinary للملفات ونماذج لغوية للتحليل."
     },
     "business": {
-      "en": "It earns from subscriptions and AI credit packs, paid by card through Kashier or locally through InstaPay. Each AI action is charged in points, so usage pays for its own AI cost.",
-      "ar": "مصدر الدخل هو الاشتراكات وباقات الرصيد، ويتم الدفع بالبطاقة عبر Kashier أو محليًا عبر InstaPay. وتُحتسب كل عملية ذكاء اصطناعي بالنقاط، فيغطي الاستخدام تكلفته."
+      "en": "It earns from AI credit packs, paid by card through Kashier or locally through InstaPay. Each AI action is charged in points, so usage pays for its own AI cost.",
+      "ar": "مصدر الدخل هو باقات الرصيد، ويتم الدفع بالبطاقة عبر Kashier أو محليًا عبر InstaPay. وتُحتسب كل عملية ذكاء اصطناعي بالنقاط، فيغطي الاستخدام تكلفته."
     },
     "results": [
       {
@@ -84,12 +84,12 @@
       "en": [
         "Picture someone applying for jobs in Cairo. They rewrite the same CV in Word, paste it into a general AI chat, hunt through job boards, and lose track of where they applied. They would gladly pay for one place that does all of it, in Arabic or English.",
         "OverQualified is that place. They upload a CV, see its score, and learn which skills a vacancy asks for that the CV is missing. It then prepares a version for that job without inventing experience, and tracks the application.",
-        "For an owner, the important part is the business around it: a free start, paid plans, points charged per AI action, local payments, and an admin panel. This is the same setup a subscription product of yours would need."
+        "For an owner, the important part is the business around it: a free start, paid credits, points charged per AI action, local payments, and an admin panel. This is the same setup a paid online product of yours would need."
       ],
       "ar": [
         "تخيل شخصًا يبحث عن عمل في القاهرة. يعيد كتابة سيرته في Word، وينسخها إلى محادثة ذكاء اصطناعي، ويتنقل بين مواقع الوظائف، ثم ينسى أين قدّم. هذا الشخص مستعد للدفع مقابل مكان واحد يفعل كل ذلك بالعربية أو الإنجليزية.",
         "هذا هو OverQualified. يرفع المستخدم سيرته، فيرى تقييمها والمهارات التي تطلبها الوظيفة ولا تظهر فيها. ثم يجهز له نسخة لهذه الوظيفة دون اختلاق خبرات، ويتابع طلب التقديم.",
-        "أما ما يهم صاحب العمل فهو النشاط التجاري حول المنتج: بداية مجانية، وباقات مدفوعة، ونقاط لكل عملية ذكاء اصطناعي، ودفع محلي، ولوحة تحكم. وهذا ما يحتاج إليه أي منتج اشتراكات تفكر في إطلاقه."
+        "أما ما يهم صاحب العمل فهو النشاط التجاري حول المنتج: بداية مجانية، ورصيد مدفوع، ونقاط لكل عملية ذكاء اصطناعي، ودفع محلي، ولوحة تحكم. وهذا ما يحتاج إليه أي منتج مدفوع تفكر في إطلاقه."
       ]
     },
     "trust": [
@@ -191,14 +191,42 @@
           "ar": "صاحب المنتج"
         },
         "gets": {
-          "en": "Plans, payments, refunds, users, and job sources, all managed from one admin panel.",
-          "ar": "الباقات والمدفوعات والمبالغ المستردة والمستخدمون ومصادر الوظائف، من لوحة تحكم واحدة."
+          "en": "Credit packs, payments, refunds, users and job sources, all managed from one admin panel.",
+          "ar": "باقات الرصيد والمدفوعات والمبالغ المستردة والمستخدمون ومصادر الوظائف، من لوحة تحكم واحدة."
         }
       }
     ],
     "fit": {
       "en": "You have a service that could become a paid online product, with free users who upgrade.",
       "ar": "لديك خدمة يمكن أن تصبح منتجًا مدفوعًا عبر الإنترنت، بمستخدمين مجانيين يترقون إلى الدفع."
+    },
+    "show": {
+      "media": "oq",
+      "embed": true,
+      "fact": {
+        "en": "170 CV analyses",
+        "ar": "170 تحليل سيرة"
+      },
+      "line": {
+        "en": "My own paid service for job seekers, in Arabic and English.",
+        "ar": "خدمتي المدفوعة للباحثين عن عمل، بالعربية والإنجليزية."
+      },
+      "from": {
+        "en": "Job seeker",
+        "ar": "باحث عن عمل"
+      },
+      "question": {
+        "en": "قدمت على وظايف كتير ومحدش كلمني",
+        "ar": "قدمت على وظايف كتير ومحدش كلمني"
+      },
+      "answer": {
+        "en": "Here's your score, and what to fix.",
+        "ar": "دي درجة سيرتك، وده اللي تصلحه."
+      },
+      "detail": {
+        "en": "They upload a CV, see what is weak, and learn what a vacancy asks for.",
+        "ar": "يرفع سيرته، فيرى نقاط الضعف وما تطلبه الوظيفة."
+      }
     }
   },
   {
@@ -398,6 +426,33 @@
     "fit": {
       "en": "You train staff, run an academy, or sell courses, and cannot currently see who is really learning.",
       "ar": "تدرب موظفين أو تدير أكاديمية أو تبيع دورات، ولا تعرف حاليًا من يتعلم فعلًا."
+    },
+    "show": {
+      "media": "pw",
+      "fact": {
+        "en": "26 members",
+        "ar": "26 عضوًا"
+      },
+      "line": {
+        "en": "A training platform with 13 courses, where you can see who is learning.",
+        "ar": "منصة تدريب فيها 13 دورة، ترى فيها من يتعلم فعلًا."
+      },
+      "from": {
+        "en": "Trainee",
+        "ar": "متدربة"
+      },
+      "question": {
+        "en": "Where do I start?",
+        "ar": "أبدأ منين؟"
+      },
+      "answer": {
+        "en": "Pick a path, then its first course.",
+        "ar": "اختاري مسار، وابدئي بأول كورس فيه."
+      },
+      "detail": {
+        "en": "Management sees who finished, who stopped and who needs a push.",
+        "ar": "ترى الإدارة من أنهى ومن توقف ومن يحتاج إلى متابعة."
+      }
     }
   },
   {
@@ -567,6 +622,34 @@
     "fit": {
       "en": "You run a paid community or customer group and it takes too much staff time.",
       "ar": "تدير مجتمعًا مدفوعًا أو مجموعة عملاء، ويستهلك ذلك وقتًا كبيرًا من فريقك."
+    },
+    "show": {
+      "media": "poxy",
+      "embed": true,
+      "fact": {
+        "en": "Day and night",
+        "ar": "ليلًا ونهارًا"
+      },
+      "line": {
+        "en": "A Discord bot that runs a community in Arabic or English.",
+        "ar": "بوت ديسكورد يدير مجتمعك بالعربية أو الإنجليزية."
+      },
+      "from": {
+        "en": "New member",
+        "ar": "عضو جديد"
+      },
+      "question": {
+        "en": "How do I get in?",
+        "ar": "أدخل إزاي؟"
+      },
+      "answer": {
+        "en": "Press the button. You're verified.",
+        "ar": "اضغط الزرار وعضويتك هتتأكد."
+      },
+      "detail": {
+        "en": "Poxy welcomes members, stops spam and raids, and posts on a schedule.",
+        "ar": "يرحب Poxy بالأعضاء، ويوقف الرسائل المزعجة والهجمات، وينشر في مواعيد محددة."
+      }
     }
   },
   {
@@ -741,7 +824,7 @@
   },
   {
     "slug": "ikseer-health",
-    "name": "Ikseer Health",
+    "name": "Ikseer Clinic",
     "categories": [
       "Healthcare",
       "Desktop Apps",
@@ -942,6 +1025,34 @@
     "fit": {
       "en": "Your business cannot stop when the internet does, or it handles sensitive customer data.",
       "ar": "لا يمكن لعملك أن يتوقف مع انقطاع الإنترنت، أو يتعامل مع بيانات عملاء حساسة."
+    },
+    "show": {
+      "media": "ikseer",
+      "embed": true,
+      "fact": {
+        "en": "11 specialties",
+        "ar": "11 تخصصًا"
+      },
+      "line": {
+        "en": "Clinic software that keeps working when the internet drops. This is the site clinics use to ask for it.",
+        "ar": "برنامج عيادات يواصل العمل حين ينقطع الإنترنت. وهذا هو الموقع الذي تطلبه العيادات منه."
+      },
+      "from": {
+        "en": "Reception",
+        "ar": "الاستقبال"
+      },
+      "question": {
+        "en": "The internet is down. Can we still book?",
+        "ar": "النت قاطع. نعرف نحجز؟"
+      },
+      "answer": {
+        "en": "Yes. Nothing stops.",
+        "ar": "أيوه. مفيش حاجة بتقف."
+      },
+      "detail": {
+        "en": "Bookings, patient files and invoices live on the clinic's own computer.",
+        "ar": "الحجوزات وملفات المرضى والفواتير محفوظة على جهاز العيادة نفسه."
+      }
     }
   },
   {
@@ -956,7 +1067,7 @@
       "ar": "نظام للتراخيص والاشتراكات"
     },
     "description": {
-      "en": "The system behind Ikseer Health that decides who has paid, what each clinic can use, and how much of the paid services it has used.",
+      "en": "The system behind Ikseer Clinic that decides who has paid, what each clinic can use, and how much of the paid services it has used.",
       "ar": "النظام الذي يعمل خلف إكسير هيلث: يحدد من دفع، وما يحق لكل عيادة استخدامه، وكم استهلكت من الخدمات المدفوعة."
     },
     "challenge": {
@@ -1011,7 +1122,7 @@
     },
     "trust": [
       {
-        "en": "It runs the real licensing behind Ikseer Health today.",
+        "en": "It runs the real licensing behind Ikseer Clinic today.",
         "ar": "يدير اليوم التراخيص الفعلية لإكسير هيلث."
       },
       {
@@ -1644,15 +1755,35 @@
           "en": "Estimated sales",
           "ar": "مبيعات تقديرية"
         }
-      },
-      {
-        "value": "~EGP 450",
-        "label": {
-          "en": "Estimated average order",
-          "ar": "متوسط تقديري للطلب"
-        }
       }
-    ]
+    ],
+    "show": {
+      "media": "avira",
+      "fact": {
+        "en": "1,000+ orders",
+        "ar": "أكثر من 1,000 طلب"
+      },
+      "line": {
+        "en": "A sports store its owner runs alone, from stock to offers.",
+        "ar": "متجر رياضي يديره صاحبه وحده، من المخزون إلى العروض."
+      },
+      "from": {
+        "en": "Customer",
+        "ar": "عميلة"
+      },
+      "question": {
+        "en": "Is this available in large?",
+        "ar": "ده موجود لارج؟"
+      },
+      "answer": {
+        "en": "Pick L and see the colours in stock.",
+        "ar": "اختاري L وشوفي الألوان المتاحة."
+      },
+      "detail": {
+        "en": "Stock is counted for each size and colour, so nobody orders something you don't have.",
+        "ar": "يُحسب المخزون لكل مقاس ولون، فلا يطلب أحد شيئًا ليس عندك."
+      }
+    }
   },
   {
     "slug": "kestrel-harness",
@@ -1958,6 +2089,34 @@
     "fit": {
       "en": "You sell to other companies, and buyers check you online before they call.",
       "ar": "تبيع لشركات أخرى، ويتحقق المشترون منك عبر الإنترنت قبل الاتصال."
+    },
+    "show": {
+      "media": "ebdaa",
+      "embed": true,
+      "fact": {
+        "en": "Proof comes first",
+        "ar": "الدليل أولًا"
+      },
+      "line": {
+        "en": "An environmental consultancy that shows its certificates and past clients before the first call.",
+        "ar": "شركة استشارات بيئية تعرض شهاداتها وعملاءها السابقين قبل أول مكالمة."
+      },
+      "from": {
+        "en": "Factory manager",
+        "ar": "مدير مصنع"
+      },
+      "question": {
+        "en": "Who have you worked with before?",
+        "ar": "اشتغلتوا مع مين قبل كده؟"
+      },
+      "answer": {
+        "en": "The whole list is on the site.",
+        "ar": "القايمة كلها على الموقع."
+      },
+      "detail": {
+        "en": "Certificates, equipment and a company profile are there to download and forward.",
+        "ar": "الشهادات والأجهزة وملف الشركة جاهزة للتنزيل والإرسال."
+      }
     }
   },
   {
@@ -2115,6 +2274,34 @@
     "fit": {
       "en": "Your products change often, or you want to look bigger than your competitors online.",
       "ar": "تتغير منتجاتك كثيرًا، أو تريد أن تبدو أكبر من منافسيك عبر الإنترنت."
+    },
+    "show": {
+      "media": "roxana",
+      "embed": true,
+      "fact": {
+        "en": "No photo shoots",
+        "ar": "بلا جلسات تصوير"
+      },
+      "line": {
+        "en": "Every paint is drawn in 3D. Pick one and watch the room change with it.",
+        "ar": "كل دهان مرسوم بشكل ثلاثي الأبعاد. اختر واحدًا وشاهد الغرفة تتغير معه."
+      },
+      "from": {
+        "en": "Shop owner",
+        "ar": "صاحب محل"
+      },
+      "question": {
+        "en": "Can you send photos of the new pack?",
+        "ar": "ابعتلي صور العبوة الجديدة؟"
+      },
+      "answer": {
+        "en": "See it from every side, in 3D.",
+        "ar": "شوفها من كل ناحية، ثلاثية الأبعاد."
+      },
+      "detail": {
+        "en": "When a pack changes, a few values change with it. Nobody books a photographer.",
+        "ar": "حين تتغير العبوة تتغير معها بضع قيم، دون الحاجة إلى مصور."
+      }
     }
   },
   {
@@ -2157,7 +2344,7 @@
     "links": {
       "github": null,
       "demo": null,
-      "download": "https://github.com/OmarAlsayed10/kestrel-brain-mobile/releases/download/v0.3.18/noterel-0.3.18.apk"
+      "download": "https://github.com/OmarAlsayed10/kestrel-brain-mobile/releases/latest"
     },
     "scope": {
       "en": "Save from any app, import from Notion, Obsidian, and Anki, turn audio into text on the phone, pull text from web pages, YouTube, and scanned PDFs, search, and encrypted backups.",
@@ -2168,8 +2355,8 @@
       "ar": "تطبيق React Native وExpo، وكل بياناته مشفرة بـSQLCipher. وتتولى وحدة Rust الاتصال المشفر بالحاسوب عبر بروتوكول Noise، ولا تخرج أي بيانات من الجهاز دون إجراء صريح من المستخدم."
     },
     "business": {
-      "en": "The free app brings users in. A paid plan is planned at EGP 399 a month with AI answers and cloud features, though purchases are not open yet. Because core features run on the phone, free users cost very little to serve.",
-      "ar": "يجذب التطبيق المجاني المستخدمين. ومن المخطط إطلاق باقة مدفوعة بسعر 399 جنيهًا شهريًا تشمل إجابات الذكاء الاصطناعي ومزايا سحابية، لكن الشراء غير متاح بعد. ولأن المزايا الأساسية تعمل على الهاتف، فتكلفة خدمة المستخدم المجاني قليلة جدًا."
+      "en": "The free app brings users in, and paid extras are planned but not on sale yet. Because the core runs on the phone, free users cost very little to serve.",
+      "ar": "يجذب التطبيق المجاني المستخدمين، والمزايا المدفوعة مخططة لكنها غير متاحة للشراء بعد. ولأن المزايا الأساسية تعمل على الهاتف، فتكلفة خدمة المستخدم المجاني قليلة جدًا."
     },
     "story": {
       "en": [
@@ -2290,6 +2477,34 @@
     "fit": {
       "en": "You want a mobile app that people keep using, without high monthly server bills.",
       "ar": "تريد تطبيق هاتف يستمر الناس في استخدامه، دون فواتير خوادم شهرية مرتفعة."
+    },
+    "show": {
+      "media": "noterel",
+      "app": true,
+      "fact": {
+        "en": "Works offline",
+        "ar": "يعمل دون إنترنت"
+      },
+      "line": {
+        "en": "A private Android notebook that turns voice and video into text you can search.",
+        "ar": "دفتر ملاحظات خاص على أندرويد يحوّل الصوت والفيديو إلى نص يمكنك البحث فيه."
+      },
+      "from": {
+        "en": "Student",
+        "ar": "طالبة"
+      },
+      "question": {
+        "en": "Can you type up this lecture for me?",
+        "ar": "ممكن تكتبلي المحاضرة دي؟"
+      },
+      "answer": {
+        "en": "Turned into text, on the phone.",
+        "ar": "بقت نص، على التليفون نفسه."
+      },
+      "detail": {
+        "en": "It works in Arabic and English, and the recording never has to leave the phone.",
+        "ar": "يعمل بالعربية والإنجليزية، ولا يلزم أن يغادر التسجيل الهاتف."
+      }
     }
   },
   {
@@ -2469,5 +2684,181 @@
         }
       }
     ]
+  },
+  {
+    "slug": "centlark",
+    "name": "Centlark",
+    "categories": [
+      "Mobile Apps"
+    ],
+    "status": "in-progress",
+    "discipline": {
+      "en": "Private money app for Android",
+      "ar": "تطبيق أندرويد خاص لإدارة المال"
+    },
+    "description": {
+      "en": "An Android app for Egypt and the Gulf that tracks spending, subscriptions, free trials, bills and grocery prices, with no bank login. It is being prepared for testers.",
+      "ar": "تطبيق أندرويد لمصر والخليج يتابع المصروفات والاشتراكات والفترات التجريبية والفواتير وأسعار البقالة، دون تسجيل دخول للبنك. ويجري تجهيزه للتجربة."
+    },
+    "challenge": {
+      "en": "Money leaks in small amounts: a free trial that turns into a charge, a subscription nobody uses, a bill that went up. Most money apps ask for a bank login or only speak English.",
+      "ar": "يتسرب المال بمبالغ صغيرة: فترة تجريبية تتحول إلى خصم، واشتراك لا يستخدمه أحد، وفاتورة ارتفعت. ومعظم تطبيقات المال تطلب تسجيل الدخول إلى البنك أو لا تتحدث إلا الإنجليزية."
+    },
+    "outcome": {
+      "en": "Trials, subscriptions, bills, bank texts, receipts, shopping lists and the monthly summary are built, in Arabic and English. It is not on Google Play yet.",
+      "ar": "اكتملت الفترات التجريبية والاشتراكات والفواتير ورسائل البنك والإيصالات وقوائم التسوق والملخص الشهري، بالعربية والإنجليزية. ولم يُنشر على Google Play بعد."
+    },
+    "publishedAt": "2026-11-15T10:00:00.000Z",
+    "images": [],
+    "technologies": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Material 3",
+      "Room",
+      "Roborazzi"
+    ],
+    "links": {
+      "github": null,
+      "demo": null,
+      "download": null
+    },
+    "scope": {
+      "en": "Free trial reminders, subscriptions with price history, bills, accounts by last four digits, reading Egyptian bank text messages, receipt reading, grocery prices by store, and monthly insights, in Arabic and English.",
+      "ar": "تذكير بانتهاء الفترات التجريبية، واشتراكات مع سجل الأسعار، وفواتير، وحسابات بآخر أربعة أرقام فقط، وقراءة رسائل البنوك المصرية، وقراءة الإيصالات، وأسعار البقالة حسب المتجر، وملخص شهري، بالعربية والإنجليزية."
+    },
+    "approach": {
+      "en": "A native Kotlin app with Jetpack Compose and Room keeps everything on the phone. Screens are checked in Arabic and English, light and dark, and large font sizes before each phase is accepted.",
+      "ar": "تطبيق Kotlin أصلي مبني بـJetpack Compose وRoom، وتبقى كل البيانات على الهاتف. وتُراجع الشاشات بالعربية والإنجليزية، وفي الوضعين الفاتح والداكن، وبالخطوط الكبيرة قبل قبول كل مرحلة."
+    },
+    "business": {
+      "en": "A reminder before a trial ends or an unused subscription renews saves the user real money every month, which is a clear reason to keep the app.",
+      "ar": "تذكير واحد قبل انتهاء فترة تجريبية أو تجديد اشتراك غير مستخدم يوفر على المستخدم مالًا حقيقيًا كل شهر، وهذا سبب واضح للاحتفاظ بالتطبيق."
+    },
+    "story": {
+      "en": [
+        "Many people in Egypt sign up for a free trial with a card and forget it. A month later the charge arrives in a bank text message they never read.",
+        "Centlark catches that. It reminds you before a trial ends, shows what each card pays every month, and tells you where the month went. Records stay on the phone, and it never asks for your bank password."
+      ],
+      "ar": [
+        "كثير من الناس في مصر يشتركون في فترة تجريبية بالبطاقة ثم ينسونها. وبعد شهر يصل الخصم في رسالة من البنك لا يقرؤها أحد.",
+        "يمنع Centlark ذلك. يذكّرك قبل انتهاء الفترة التجريبية، ويعرض ما تدفعه كل بطاقة شهريًا، ويوضح أين ذهب مال الشهر. وتبقى سجلاتك على الهاتف، ولا يطلب كلمة مرور البنك أبدًا."
+      ]
+    },
+    "trust": [
+      {
+        "en": "It is not on Google Play yet, and I say so openly.",
+        "ar": "لم يُنشر على Google Play بعد، وأقول ذلك بوضوح."
+      },
+      {
+        "en": "Records stay on the phone, an account is optional, and there is no bank login.",
+        "ar": "تبقى السجلات على الهاتف، والحساب اختياري، ولا يوجد تسجيل دخول للبنك."
+      },
+      {
+        "en": "Only the last four digits of a card are ever stored.",
+        "ar": "لا يُحفظ من البطاقة إلا آخر أربعة أرقام."
+      }
+    ],
+    "headline": {
+      "en": "Stop paying for things you forgot about.",
+      "ar": "توقف عن الدفع مقابل أشياء نسيتها."
+    },
+    "beforeAfter": [
+      {
+        "before": {
+          "en": "A free trial turns into a charge",
+          "ar": "فترة تجريبية تتحول إلى خصم"
+        },
+        "after": {
+          "en": "A reminder three days before it ends",
+          "ar": "تذكير قبل انتهائها بثلاثة أيام"
+        }
+      },
+      {
+        "before": {
+          "en": "Bank texts nobody reads",
+          "ar": "رسائل بنك لا يقرؤها أحد"
+        },
+        "after": {
+          "en": "Each charge read and sorted",
+          "ar": "كل خصم يُقرأ ويُصنف"
+        }
+      },
+      {
+        "before": {
+          "en": "Guessing where the money went",
+          "ar": "تخمين أين ذهب المال"
+        },
+        "after": {
+          "en": "Monthly totals by category and card",
+          "ar": "مجموع شهري حسب الفئة والبطاقة"
+        }
+      }
+    ],
+    "work": [
+      {
+        "title": {
+          "en": "We kept your records on the phone",
+          "ar": "أبقينا سجلاتك على الهاتف"
+        },
+        "copy": {
+          "en": "Money data is private. You only sign in if you want to share a shopping list or home spending with family.",
+          "ar": "بيانات المال خاصة. ولا تسجل الدخول إلا إذا أردت مشاركة قائمة التسوق أو مصروف البيت مع عائلتك."
+        }
+      },
+      {
+        "title": {
+          "en": "We built Arabic first, not translated",
+          "ar": "بنينا العربية أولًا لا بالترجمة"
+        },
+        "copy": {
+          "en": "Every screen is checked right-to-left, with large fonts, before a phase counts as done.",
+          "ar": "تُراجع كل شاشة من اليمين إلى اليسار وبخطوط كبيرة قبل اعتبار المرحلة منتهية."
+        }
+      }
+    ],
+    "roles": [
+      {
+        "who": {
+          "en": "The user",
+          "ar": "المستخدم"
+        },
+        "gets": {
+          "en": "Reminders before money leaves, and a clear view of what each month costs.",
+          "ar": "تذكير قبل خروج المال، وصورة واضحة لتكلفة كل شهر."
+        }
+      }
+    ],
+    "fit": {
+      "en": "You want a mobile app that people trust with private data, in Arabic and English.",
+      "ar": "تريد تطبيقًا يثق به الناس في بياناتهم الخاصة، بالعربية والإنجليزية."
+    },
+    "show": {
+      "media": "centlark",
+      "app": true,
+      "fact": {
+        "en": "In testing",
+        "ar": "قيد التجربة"
+      },
+      "line": {
+        "en": "A money app that reads bank texts and receipts, and warns before a subscription renews.",
+        "ar": "تطبيق يقرأ رسائل البنك والإيصالات، وينبهك قبل تجديد أي اشتراك."
+      },
+      "from": {
+        "en": "Anyone, on the 20th",
+        "ar": "أي حد، يوم 20"
+      },
+      "question": {
+        "en": "المرتب راح فين؟",
+        "ar": "المرتب راح فين؟"
+      },
+      "answer": {
+        "en": "EGP 6,011 spent. 32% on groceries.",
+        "ar": "صرفت 6,011 جنيه. 32% منهم بقالة."
+      },
+      "detail": {
+        "en": "It reads bank texts and receipts on the phone, and reminds you before a charge. The numbers here are sample data.",
+        "ar": "يقرأ رسائل البنك والإيصالات على الهاتف، ويذكّرك قبل أي خصم. والأرقام هنا بيانات تجريبية."
+      }
+    }
   }
 ]

@@ -1,28 +1,29 @@
-import { useEffect, useState } from 'react'
-import { localized, scenes } from '../../../content'
+import { site } from '../../../content'
 import type { SiteControls } from '../../../shared/types/site'
-import { SpaceField } from '../../../shared/ui/SpaceField'
-import { Cube } from '../Cube'
-import { HomeHeader } from './HomeHeader'
-import { SceneNavigation } from './SceneNavigation'
-import { HomePageTokens } from './HomePage.tokens'
+import { PageShell } from '../../../shared/ui/PageShell'
+import { Stages } from '../../../shared/ui/Stages'
+import { TitledGrid } from '../../../shared/ui/TitledGrid'
+import { CostCalculator } from './CostCalculator'
+import { Opening } from './Opening'
+import { PhoneTour } from './PhoneTour'
+import { ProductShelf } from './ProductShelf'
+import { ServicePicker } from './ServicePicker'
 
 export const HomePage = (siteControls: SiteControls) => {
-  const [activeIndex, setActiveIndex] = useState(0)
   const { language } = siteControls
-
-  useEffect(() => {
-    const navigateWithKeys = (event: KeyboardEvent) => {
-      if (event.key === 'ArrowRight' || event.key === 'ArrowUp') setActiveIndex((index) => (index + 1) % scenes.length)
-      if (event.key === 'ArrowLeft' || event.key === 'ArrowDown') setActiveIndex((index) => (index - 1 + scenes.length) % scenes.length)
-      if (event.key === 'Home') setActiveIndex(0)
-      if (event.key === 'End') setActiveIndex(scenes.length - 1)
-    }
-    addEventListener('keydown', navigateWithKeys)
-    return () => removeEventListener('keydown', navigateWithKeys)
-  }, [])
+  const { title, end, why, pay, refuse, ask } = site.home
 
   return (
-    <main {...HomePageTokens.root}><HomeHeader {...siteControls} /><SpaceField /><p {...HomePageTokens.status} aria-live="polite">{localized(language, scenes[activeIndex].label, scenes[activeIndex].labelAr)}</p><Cube activeIndex={activeIndex} setActiveIndex={setActiveIndex} language={language} /><SceneNavigation activeIndex={activeIndex} selectScene={setActiveIndex} language={language} /><p {...HomePageTokens.hint}>{localized(language, 'Use wheel, drag, swipe, or arrow keys', 'استخدم التمرير أو السحب أو الأسهم')}</p><div {...HomePageTokens.grain} aria-hidden="true" /></main>
+    <PageShell {...siteControls} title={title[language]} end={end}>
+      <Opening language={language} />
+      <CostCalculator language={language} />
+      <ServicePicker language={language} />
+      <PhoneTour language={language} />
+      <ProductShelf language={language} />
+      <Stages language={language} />
+      <TitledGrid title={why.title} items={why.items} language={language} />
+      <section className="deal">{[pay, refuse].map((side) => <div key={side.title.en}><h2>{side.title[language]}</h2><ul>{side.items.map((item) => <li key={item.en}>{item[language]}</li>)}</ul></div>)}</section>
+      <section className="wrap ask"><h2 className="big">{ask.title[language]}</h2><div>{ask.items.map((item) => <details name="ask" key={item.title.en}><summary>{item.title[language]}</summary><p>{item.copy[language]}</p></details>)}</div></section>
+    </PageShell>
   )
 }

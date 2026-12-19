@@ -1,1 +1,0 @@
-export { AvailableProducts } from './AvailableProducts'

@@ -1,1 +1,0 @@
-export { ContactFace } from './ContactFace'

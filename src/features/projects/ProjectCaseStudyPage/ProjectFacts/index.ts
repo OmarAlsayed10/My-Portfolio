@@ -1,1 +1,0 @@
-export { ProjectFacts } from './ProjectFacts'

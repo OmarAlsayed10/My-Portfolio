@@ -1,1 +1,0 @@
-export { CapabilitiesFace } from './CapabilitiesFace'

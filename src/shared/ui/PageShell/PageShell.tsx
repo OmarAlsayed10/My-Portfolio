@@ -1,30 +1,15 @@
-import { aboutContent, localized, whatsappLink } from "../../../content";
-import type { SiteControls } from "../../types/site";
-import { PageMotion } from "../PageMotion/PageMotion";
-import { SpaceField } from "../SpaceField";
-import { SiteHeader } from "./SiteHeader";
-import { PageShellTokens } from "./PageShell.tokens";
+import { useEffect } from 'react'
+import type { ReactNode } from 'react'
+import { site } from '../../../content'
+import type { Text } from '../../../content'
+import type { SiteControls } from '../../types/site'
+import { ContactEnd } from './ContactEnd'
+import { SiteHeader } from './SiteHeader'
 
-export const PageShell = ({
-  children,
-  ...siteControls
-}: SiteControls & { children: React.ReactNode }) => (
-  <div {...PageShellTokens.root}>
-    <SiteHeader {...siteControls} />
-    <SpaceField className={PageShellTokens.field.className} />
-    <PageMotion>{children}</PageMotion>
-    <footer {...PageShellTokens.footer}>
-      <span>{aboutContent.brand.name} © 2026</span>
-      <span>
-        {localized(
-          siteControls.language,
-          "I build what the work actually needs.",
-          "أبني ما يحتاج إليه عملك فعلًا.",
-        )}
-      </span>
-    </footer>
-    <a {...PageShellTokens.whatsapp} href={whatsappLink} target="_blank" rel="noreferrer">
-      {localized(siteControls.language, "WhatsApp", "واتساب")}
-    </a>
-  </div>
-);
+type PageShellProps = SiteControls & { title: string; end?: Text; children: ReactNode }
+
+export const PageShell = ({ title, end = site.common.end, children, ...siteControls }: PageShellProps) => {
+  useEffect(() => { document.title = title }, [title])
+
+  return <><SiteHeader {...siteControls} /><main>{children}<ContactEnd language={siteControls.language} title={end} /></main></>
+}

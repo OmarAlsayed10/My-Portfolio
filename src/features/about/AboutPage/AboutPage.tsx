@@ -1,70 +1,21 @@
-import { Link } from "react-router";
-import { aboutContent, localized } from "../../../content";
-import type { SiteControls } from "../../../shared/types/site";
-import { DisplayHeading } from "../../../shared/ui/DisplayHeading";
-import { PageShell } from "../../../shared/ui/PageShell";
-import { AboutPageTokens } from "./AboutPage.tokens";
+import { Link } from 'react-router'
+import { site } from '../../../content'
+import type { SiteControls } from '../../../shared/types/site'
+import { PageShell } from '../../../shared/ui/PageShell'
+import { Stages } from '../../../shared/ui/Stages'
+import { TitledGrid } from '../../../shared/ui/TitledGrid'
 
 export const AboutPage = (siteControls: SiteControls) => {
-  const { language } = siteControls;
-  const details = aboutContent.sections.about;
+  const { language } = siteControls
+  const { title, intro, change, standards, tool } = site.about
+
   return (
-    <PageShell {...siteControls}>
-      <main {...AboutPageTokens.root}>
-        <p>{localized(language, details.eyebrow, details.eyebrowAr)}</p>
-        <DisplayHeading as="h1" variant="page">
-          {localized(language, details.title, details.titleAr)}
-        </DisplayHeading>
-        <div {...AboutPageTokens.statement}>
-          <p>{localized(language, details.copy, details.copyAr)}</p>
-        </div>
-        <section {...AboutPageTokens.narrative}>
-          {details.story.map((story, index) => (
-            <article key={story.title}>
-              <span>0{index + 1}</span>
-              <div>
-                <DisplayHeading variant="feature">
-                  {localized(language, story.title, story.titleAr)}
-                </DisplayHeading>
-                <p>{localized(language, story.copy, story.copyAr)}</p>
-              </div>
-            </article>
-          ))}
-        </section>
-        <section {...AboutPageTokens.principles}>
-          <header>
-            <p>{localized(language, "How I work", "كيف أعمل")}</p>
-            <DisplayHeading variant="section">
-              {localized(
-                language,
-                details.principlesTitle,
-                details.principlesTitleAr,
-              )}
-            </DisplayHeading>
-          </header>
-          <div>
-            {details.principles.map((principle) => (
-              <article key={principle.title}>
-                <DisplayHeading as="h3" variant="subsection">
-                  {localized(language, principle.title, principle.titleAr)}
-                </DisplayHeading>
-                <p>{localized(language, principle.copy, principle.copyAr)}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-        <blockquote {...AboutPageTokens.quote}>
-          {localized(language, details.closing, details.closingAr)}
-        </blockquote>
-        <Link {...AboutPageTokens.next} to="/contact" viewTransition>
-          {localized(
-            language,
-            "Bring me the difficult part",
-            "أخبرني بأصعب ما يواجهك",
-          )}{" "}
-          ↗
-        </Link>
-      </main>
+    <PageShell {...siteControls} title={`${site.common.about[language]}, ${site.brand.name[language]}`}>
+      <section className="top"><h1>{title[language]}</h1><p>{intro[language]}</p></section>
+      <section className="wrap two cost"><h2 className="big">{change.title[language]}</h2><ul>{change.items.map((item) => <li key={item.title.en}><h3>{item.title[language]}</h3><p>{item.copy[language]}</p></li>)}</ul></section>
+      <Stages language={language} />
+      <TitledGrid title={standards.title} items={standards.items} language={language} />
+      <section className="deal"><div><h2>{tool.title[language]}</h2><p>{tool.copy[language]}</p></div><div><h2>{tool.see[language]}</h2><p><Link to="/projects/kestrel-harness">{tool.link[language]}</Link></p></div></section>
     </PageShell>
-  );
-};
+  )
+}
